@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic Workflow"
+  short_description: "Plan, act, verify, and hand off cleanly"
+  default_prompt: "Use $agentic-workflow to run this task with clear discovery, execution, verification, and handoff."
